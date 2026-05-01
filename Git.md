@@ -1,3 +1,3 @@
-[[Git Setup]]
-[[Git Workflow]]
-[[Git Resources]]
+[[Git Setup]]  
+[[Git Workflow]]  
+[[Git Resources]]  
