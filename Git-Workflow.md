@@ -73,8 +73,50 @@ git checkout main
 
 
 </details>
-<details>
 
+<details>
+<summary> ... ↳ NeoVim </summary>
+
+Make sure you have LazyVim and Lazygit installed. open the file in NeoVim.  
+Open Lazygit: `Space` `g` `g`
+
+#### Create and go to feature branch
+`4` `n`... then type branch name ... `Enter`
+#### Add
+`1` `a`  
+you can also stage individual files with `Enter`
+#### Commit 
+`1` `c`  ... then type message ... `Enter`
+#### Push
+`P`
+(choose “push + set upstream” if asked)
+#### Create pull request and connect pull request to task
+not supported. use  
+`gh pr create`
+
+#### Review pull request 
+
+`o` from PR view, or just do...  
+`gh pr view 123 --web`
+
+#### Request changes to pull request
+
+not supported, use `gh pr review 123 --request-changes -b "Needs more tests"`
+
+#### Approve pull request 
+
+not supported. use `gh pr review 123 --approve`
+
+### and merge pull request with main
+
+`4` ...Select PR branch... `m` ...choose how you want to merge... `Enter`
+
+#### Go to main branch
+`4` ... select main... `Enter`
+
+</details>
+
+<details>
 <summary> ... ↳ Windows</summary>
 
 
