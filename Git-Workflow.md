@@ -27,7 +27,7 @@ git add .
 ```bash
 git commit -m "feature/taskName"
 ```
-Here you can include the ticket the number of the issue like this `#23` it only makes a link in the commit history
+In the message string, you can include the ticket to the issue like this "`#23`". It just makes a link to the issue in the commit history.
 
 #### Push
 ```bash
