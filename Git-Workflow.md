@@ -16,7 +16,7 @@ Click to navigate ...
 
 #### Create and go to feature branch
 ```bash
-git checkout -b feature_taskName
+git checkout -b feature/taskName
 ```
 #### Add
 ```bash
@@ -24,11 +24,11 @@ git add .
 ```
 #### Commit 
 ```bash
-git commit -m "feature_taskName"
+git commit -m "feature/taskName"
 ```
 #### Push
 ```bash
-git commit -m feature_taskName
+git push -u origin feature/taskName
 ```
 #### Create pull request and connect pull request to task
 Make sure you have Github Client installed (with homebrew) and configured. 
