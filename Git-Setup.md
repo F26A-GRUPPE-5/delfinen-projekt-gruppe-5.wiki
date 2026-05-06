@@ -12,7 +12,7 @@ The best in my opinion is to use [Homebrew Package Manager](https://brew.sh/).
 ```bash
 brew install git
 ```
-When working with github, it is a good idea to connect your computer to your GitHub account with an SSH key, so you don't need to type your password every time you push and pull. see our [SSH Key Guide](gitSSHGuide.md)
+When working with github, it is a good idea to connect your computer to your GitHub account with an SSH key, so you don't need to type your password every time you push and pull. See header 3 below
 
 
 ---
