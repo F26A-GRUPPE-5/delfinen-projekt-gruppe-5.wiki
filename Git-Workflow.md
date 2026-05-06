@@ -16,7 +16,8 @@ Click to navigate ...
 Mac
 - IntelliJ: `Option` + `F12` 
 - VS Code: `Ctrl` + `` ` `` 
-<details>
+
+</details>
 
 #### Create and go to feature branch
 ```bash
