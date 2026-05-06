@@ -7,12 +7,16 @@ Click to navigate ...
 <summary>   Terminal </summary>
 
 <details>
-<summary> ... ↳ bash (Mac) </summary>
+<summary> ... ↳ normal terminal </summary>
 
-  
-💡tip: you can go to the terminal with following shortcuts: 
+
+<details>
+<summary> 💡tip to open terminal </summary>  
+
+Mac
 - IntelliJ: `Option` + `F12` 
 - VS Code: `Ctrl` + `` ` `` 
+<details>
 
 #### Create and go to feature branch
 ```bash
@@ -116,22 +120,6 @@ not supported. use `gh pr review 123 --approve`
 
 </details>
 
-<details>
-<summary> ... ↳ Windows</summary>
-
-
-#### Create and go to feature branch
-#### Add
-#### Commit 
-#### Push
-#### Create pull request
-#### Add pull request to task
-#### Review and merge pull request with main
-#### Go to main branch
-
-
-
-</details>
 </details>
 
 <details>
